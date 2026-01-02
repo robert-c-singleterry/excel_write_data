@@ -1,0 +1,28 @@
+ Quite is off
+ Output Field Size:           15
+ Dep Idx:            1           5
+ Indep Idx:            1          20
+ Output Filename: data2.txt
+ In set_Dep_Title
+ Title_Dep Allocated
+ Title_Dep: #/cm^2-<t>    
+ Number:            0
+ set_Dep_Title successful
+ In set_Indep_Title
+ Title_Indep Allocated
+ Title_Indep: MeV@A=aaa_Z=zz
+ Number:            2
+ First_Indep Allocated
+ First_Indep:            7          13
+ Last_Indep Allocated
+ Last_Indep:            9          14
+ A_Indep Allocated
+ A_Indep:            1           2
+ A_Indep:            2           4
+ A_Indep:            3           6
+ A_Indep:            4           8
+ A_Indep:            5          10
+ set_Indep_Title successful
+ Building Title
+ Writting data2.txt
+ Test passed.
